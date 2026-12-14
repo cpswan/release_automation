@@ -1,7 +1,7 @@
 # Dockerfile.package
 # A dockerfile for packaging SSH No Ports releases using docker buildx
 
-FROM atsigncompany/buildimage:3.14.2@sha256:8e1c67d2c5fa615d82bd02e9a81abed8ed0bb3a1aac3cb21b2a9acd0ac1e8178 AS build
+FROM atsigncompany/buildimage:3.14.3@sha256:27df8ede0f6d6886fad87585af1683751eb754b61a6697d84464af687fe98d66 AS build
 # Using atsigncompany/buildimage until official dart image has RISC-V support
 WORKDIR /sshnoports
 COPY . .
